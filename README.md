@@ -32,3 +32,7 @@ Right-click the tray icon, untick **Start with Windows**, choose **Exit**, then 
 
 - It cannot move apps running as administrator, such as Task Manager.
 - A faint 1 px line can show on the neighbouring monitor beside a snapped window. That is the window outline, moved out of the way so snapped windows sit flush.
+
+## License
+
+[MIT](LICENSE)
